@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.4] — 2026-12-02
+
+- 新增 `.github/workflows/release-gate.yml` 与 `scripts/verify-release.mjs`：tag 推送时校验 package.json / 运行时常量 / CHANGELOG 三处版本一致。
+- 新增 `npm run verify:release` 本地入口；无行为变更。
 ## 1.2.3 — 2026-11-19
 
 - 对齐 DeepSeek Harness 0.2.2-rc.5：`engines.dsh` 提升至 `>=0.2.2-rc.5`，`lib/config.js` 的 `VERSION` 与面板构建产物同步为 `1.2.3`；绘图引擎不变，73/73 测试通过。
