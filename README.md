@@ -227,4 +227,4 @@ dsh-sci-plot/
 
 ## License
 
-MIT © YansongG-HKU
+MITNC-1.0 © YansongG-HKU
