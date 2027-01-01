@@ -1,6 +1,6 @@
 # 科研绘图 · dsh-sci-plot
 
-> **兼容性（DSH 0.3.0-rc.2，2026-12-15 实测）**：只用公开扩展点（tools / systemPrompt / webServer / slots / locale）；在 0.3.0-rc.2（React 19 客户端）桌面运行时加载正常，本地回归 73/73 通过。
+> **兼容性（DSH 0.4.0-rc.2，2027-01-01 实测）**：只用公开扩展点（tools / systemPrompt / webServer / slots / locale）；在 0.4.0-rc.2（React 19 客户端）桌面运行时加载正常，本地回归 73/73 通过。
 
 > 把「能出图」变成「能投稿」。12 个学科预设 × 16 种期刊风格 × 71 个图种 × 色盲安全配色 × 矢量导出 × 投稿就绪度质检，面板与 Agent 工具一体。
 

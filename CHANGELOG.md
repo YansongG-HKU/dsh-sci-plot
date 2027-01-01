@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.7] — 2027-01-01
+
+- 对齐 DeepSeek Harness 0.4.0-rc.2（Desktop）：`engines.dsh` 由 `^0.3.0-rc.2` 升到 `^0.4.0-rc.2`，package.json 与运行时版本常量同步到 1.2.7；0.4.0-rc.2 桌面运行时该插件行 active（rows>0、fiberPhase=active），本地回归 73/73 通过。
+- 版本常量与客户端产物同步重建（client.js 326995 字节）；本插件未使用 0.4.0 移除的旧会话搜索接口。
+- 同步远端许可证变更：LICENSE、README 与 package.json 的 license 更新为 MITNC-1.0（`SEE LICENSE IN LICENSE`）。
+
 ## [1.2.6] — 2026-12-15
 
 - 对齐 DeepSeek Harness 0.3.0-rc.2（Desktop）：`engines.dsh` 由 `^0.3.0-rc.1` 升到 `^0.3.0-rc.2`，版本常量与客户端产物同步到 1.2.6；0.3.0-rc.1 → 0.3.0-rc.2 的唯一升级项是自动电脑操作从可选组合包移入内置插件设置（cua-bundle-retired），本插件未使用该组合包或相关配置，其余公开扩展点无变化；0.3.0-rc.2 桌面运行时该插件行 active，本地回归 73/73 通过。
